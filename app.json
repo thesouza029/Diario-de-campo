@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Diário de campo",
+    "slug": "diario-de-campo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6b4226",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O Diário de campo usa a galeria para você escolher uma foto já existente para o registro.",
+          "cameraPermission": "O Diário de campo usa a câmera para fotografar a ocorrência que você quer registrar."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O Diário de campo usa a sua localização para anexar a posição (GPS) ao registro no momento em que você salva."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#6b4226"
+        }
+      ]
+    ],
+    "scheme": "diariodecampo"
+  }
+}
